@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Space Dragon — Igniting Humanity's Next Leap</title>
+  <style>
+    :root{
+      --bg:#05060a;
+      --panel:#0b0e14;
+      --accent:#6af0ff;
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      font-family: Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: radial-gradient(ellipse at 20% 10%, rgba(106,240,255,0.06), transparent 10%),
+                  linear-gradient(180deg,#03040a 0%, #071025 60%),var(--bg);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    header{
+      padding:28px 40px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      position:sticky;
+      top:0;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      border-bottom:1px solid rgba(255,255,255,0.03);
+      z-index:50;
+    }
+    .logo{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo svg{height:44px;width:44px}
+    .brand{font-weight:700;letter-spacing:0.4px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .cta{
+      background: linear-gradient(90deg,var(--accent), #67d0ff55);
+      color:#03121a;
+      border:none;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer;
+      box-shadow: 0 6px 18px rgba(106,240,255,0.08), inset 0 -2px 6px rgba(0,0,0,0.2);
+    }
+
+    .hero{
+      padding:96px 6vw;
+      display:flex;
+      gap:48px;
+      align-items:center;
+      max-width:1200px;
+      margin:0 auto;
+    }
+    .hero .left{flex:1;min-width:320px}
+    h1{font-size:48px;margin:0 0 12px}
+    p.lead{color:var(--muted);font-size:18px;margin:0 0 22px;max-width:680px}
+    .actions{display:flex;gap:12px;margin-top:18px}
+    .btn-outline{
+      background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:var(--muted);font-weight:700;cursor:pointer;
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    .hero .right{width:420px}
+    .launch-visual{
+      height:320px;border-radius:12px;background:
+      url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><rect width="100%" height="100%" fill="%23020510"/><g fill="%23a7f1ff" opacity="0.06"><circle cx="200" cy="50" r="2"/><circle cx="400" cy="80" r="2"/><circle cx="620" cy="20" r="2"/></g><g fill="%23ffd36a" opacity="0.14"><ellipse cx="1100" cy="60" rx="6" ry="6"/></g><g fill="%23ffffff" opacity="0.06"><rect x="0" y="600" width="1200" height="200"/></svg>') center/cover no-repeat;
+      display:flex;align-items:flex-end;justify-content:center;padding:18px;color:var(--muted)
+    }
+
+    section.features{padding:48px 6vw;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .feature h3{margin:0 0 8px}
+    footer{padding:40px 6vw;margin-top:40px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin-left:auto;margin-right:auto}
+    @media(max-width:900px){
+      .hero{flex-direction:column; padding:48px 6vw}
+      section.features{grid-template-columns:1fr}
+      nav a{display:none}
+      header{padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">
+      <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Space Dragon logo">
+        <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6af0ff"/><stop offset="1" stop-color="#7ad3ff"/></linearGradient></defs>
+        <rect width="48" height="48" rx="10" fill="#071025"/>
+        <path d="M10 34c6-9 14-12 22-14-4 7-9 14-18 14-1 0-6 0-4 0z" fill="url(%23g)"/>
+        <path d="M30 6c-2 6-6 8-10 12 8-2 12-6 14-10-1 0-2-2-4-2z" fill="#9af6ff" opacity="0.9"/>
+      </svg>
+      <div>
+        <div class="brand">Space Dragon</div>
+        <div style="font-size:12px;color:var(--muted)">Aerospace • Reusable • Interplanetary</div>
+      </div>
+    </a>
+    <nav>
+      <a href="#missions">Missions</a>
+      <a href="#vehicles">Vehicles</a>
+      <a href="#careers">Careers</a>
+    </nav>
+    <button class="cta" onclick="location.href='#contact'">Contact</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="left">
+        <h1>Igniting Humanity's Next Leap Beyond the Stars</h1>
+        <p class="lead">Space Dragon develops reusable launch vehicles, autonomous orbital systems, and logistics for lunar and Mars operations. We combine rapid iteration, AI navigation, and lightweight composites to reduce costs and accelerate exploration.</p>
+        <div class="actions">
+          <button class="cta" onclick="location.href='#missions'">Explore Missions</button>
+          <button class="btn-outline" onclick="location.href='#vehicles'">View Vehicles</button>
+        </div>
+
+        <div style="margin-top:28px;display:flex;gap:12px;align-items:center">
+          <div class="card" style="padding:12px;">
+            <strong>Active Mission</strong>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">LST-02 — Lunar supply & logistics</div>
+          </div>
+          <div class="card" style="padding:12px;">
+            <strong>Next Launch</strong>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">SD-7 StarLance — Test flight window open</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="right">
+        <div class="card launch-visual">
+          <div>
+            <div style="font-weight:700;font-size:16px">Launch Status</div>
+            <div style="color:var(--muted);margin-top:6px">Ready — Systems nominal</div>
+          </div>
+        </div>
+
+        <div style="height:18px"></div>
+
+        <div class="card">
+          <div style="font-weight:700">Careers — We're Hiring</div>
+          <div style="color:var(--muted);margin-top:8px">Propulsion • AI Navigation • Structures • Robotics</div>
+          <div style="margin-top:12px"><button class="btn-outline" onclick="location.href='#careers'">Apply Now</button></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="vehicles" class="features">
+      <div class="card feature">
+        <h3>SD-1 Firewing</h3>
+        <div style="color:var(--muted)">Small-lift reusable vehicle optimized for rapid satellite deployment.</div>
+      </div>
+      <div class="card feature">
+        <h3>SD-7 StarLance</h3>
+        <div style="color:var(--muted)">Heavy-lift system with vertical landing and orbital refueling capability.</div>
+      </div>
+      <div class="card feature">
+        <h3>SD-X Quantum</h3>
+        <div style="color:var(--muted)">Experimental high-efficiency propulsion and advanced guidance.</div>
+      </div>
+    </section>
+
+    <section id="missions" style="padding:40px 6vw;max-width:1200px;margin:0 auto;">
+      <div class="card">
+        <h2 style="margin-top:0">Missions & Programs</h2>
+        <ul style="color:var(--muted)">
+          <li><strong>Lunar Supply Transport (LST-02)</strong> — Resupply and logistics for lunar habitats.</li>
+          <li><strong>Orbital Internet Constellation Phase-1</strong> — Low-latency broadband network.</li>
+          <li><strong>Mars PathFinder Drone Systems</strong> — Robotic scouting for logistics routes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="careers" style="padding:24px 6vw 80px;max-width:1200px;margin:0 auto;">
+      <div class="card">
+        <h2 style="margin-top:0">Careers</h2>
+        <p style="color:var(--muted)">Join a team building the future of spaceflight. Send CVs to <a href="mailto:careers@spacedragon.example" style="color:var(--accent)">careers@spacedragon.example</a></p>
+        <ul style="color:var(--muted)">
+          <li>Aerospace Propulsion Engineer</li>
+          <li>Structural Design Lead</li>
+          <li>AI Navigation Architect</li>
+          <li>Flight Operations Specialist</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div>
+      <div style="font-weight:700">Space Dragon</div>
+      <div style="color:var(--muted);font-size:13px">Headquarters — Space Dragon Launch Facility, Earth Orbit Gateway, India</div>
+    </div>
+    <div style="text-align:right">
+      <div style="color:var(--muted);font-size:13px">Email: info@spacedragon.example</div>
+      <div style="margin-top:8px"><a href="#" style="text-decoration:none;color:var(--accent);font-weight:700">Privacy • Terms</a></div>
+    </div>
+  </footer>
+</body>
+</html>
